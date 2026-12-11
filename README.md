@@ -72,11 +72,19 @@ Replit is a cloud-based development platform that lets you create, run, and depl
 
 Everything profiled for Replit is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/replit/](https://apis.io/providers/replit/)** — or go straight to one of the APIs or properties below.
 
-### APIs (3)
+### APIs (11)
 
 - [Replit Deployments API](https://apis.io/apis/replit/replit-deployments-api/) — The Deployments API from Replit — 2 operation(s) for deployments.
 - [Replit Repls API](https://apis.io/apis/replit/replit-repls-api/) — The Repls API from Replit — 4 operation(s) for repls.
 - [Replit Users API](https://apis.io/apis/replit/replit-users-api/) — The Users API from Replit — 3 operation(s) for users.
+- [Replit Approval requests API](https://apis.io/apis/replit/replit-approval-requests-api/) — Review requests for Budget limit increases, member seats, public Project publishing, and individual Project publishes.
+- [Replit Budgets API](https://apis.io/apis/replit/replit-budgets-api/) — Account and workspace usage budgets and limits.
+- [Replit Compliance API](https://apis.io/apis/replit/replit-compliance-api/) — Account compliance data.
+- [Replit Groups API](https://apis.io/apis/replit/replit-groups-api/) — Workspace groups and group membership data.
+- [Replit Members API](https://apis.io/apis/replit/replit-members-api/) — Account and workspace membership data.
+- [Replit Projects API](https://apis.io/apis/replit/replit-projects-api/) — Projects owned by workspaces in the authenticated Account.
+- [Replit Usage API](https://apis.io/apis/replit/replit-usage-api/) — Account usage and spend reporting.
+- [Replit Workspaces API](https://apis.io/apis/replit/replit-workspaces-api/) — Workspaces owned by the authenticated Account.
 
 ### Published properties
 
@@ -88,11 +96,19 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Replit Agentic Access](https://apis.io/agentic-access/replit/replit-agentic-access/)
 
-#### JSON Schema (1)
+#### JSON Schema (9)
 
 The data models the API reads and writes.
 
+- [budget-limit-increase-request-response](https://apis.io/schemas/replit/replit-budget-limit-increase-request-response/)
+- [budget-limit-increase-request-review](https://apis.io/schemas/replit/replit-budget-limit-increase-request-review/)
+- [Deployment](https://apis.io/schemas/replit/replit-deployment/)
+- [member-access-request-review](https://apis.io/schemas/replit/replit-member-access-request-review/)
+- [PublicPublishEnablementRequestReview](https://apis.io/schemas/replit/replit-public-publish-enablement-request-review/)
+- [PublishingRequestReview](https://apis.io/schemas/replit/replit-publishing-request-review/)
 - [Replit Repl](https://apis.io/schemas/replit/replit-repl/)
+- [usage-response](https://apis.io/schemas/replit/replit-usage-response/)
+- [User](https://apis.io/schemas/replit/replit-user/)
 
 #### JSON Structure (1)
 
@@ -130,6 +146,14 @@ Postman and Open Collection request collections.
 - [Replit Deployments Repls API](https://apis.io/collections/replit/postman-replit-repls-api/)
 - [Replit Deployments Users API](https://apis.io/collections/replit/postman-replit-users-api/)
 
+#### Overlays (3)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Replit Deployments Api Phrasing Overlay](https://apis.io/overlays/replit/replit-deployments-api-phrasing-overlay/)
+- [Replit Repls Api Phrasing Overlay](https://apis.io/overlays/replit/replit-repls-api-phrasing-overlay/)
+- [Replit Users Api Phrasing Overlay](https://apis.io/overlays/replit/replit-users-api-phrasing-overlay/)
+
 #### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
@@ -145,11 +169,12 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Replit Domain Security](https://apis.io/security/replit/replit-domain-security/)
 - [Replit Trust Center](https://apis.io/security/replit/replit-trust-center/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Replit Plans Pricing](https://apis.io/plans/replit/replit-plans-pricing/)
+- [Replit Price Estimates](https://apis.io/plans/replit/replit-price-estimates/)
 
 #### Rate limits (1)
 
@@ -171,6 +196,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://docs.replit.com)
 - [Pricing](https://replit.com/pricing)
 - [Blog](https://blog.replit.com)
+- [Compliance](https://trust.replit.com/)
 - [Terms of service](https://replit.com/site/terms)
 - [Privacy policy](https://replit.com/site/privacy)
 - [GitHub](https://github.com/replit)
@@ -178,18 +204,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 49.2** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 58.7** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 64.3 |
-| Contract quality | 60.3 |
+| Contract quality | 67.6 |
 | Contract governance | 27.3 |
-| Operational transparency | 26.3 |
+| Operational transparency | 31.0 |
 | Developer ergonomics | 44.0 |
-| Access clarity | 53.9 |
+| Access clarity | 93.6 |
 
-**Agent readiness 20.7** — agent-aware
+**Agent readiness 32.4** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -197,7 +223,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
 | MCP Server | — |
-| Auth Clarity | bearer (partial credit) |
+| Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
 | OpenAPI Examples | — |
@@ -208,14 +234,19 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
-| Delegated Identity | — |
+| Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | — |
-| Dynamic Client Registration | — |
+| Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 29.4** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 23.5** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/replit/](https://apis.io/providers/replit/).
 
