@@ -96,19 +96,29 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Replit Agentic Access](https://apis.io/agentic-access/replit/replit-agentic-access/)
 
-#### JSON Schema (9)
+#### JSON Schema (19)
 
 The data models the API reads and writes.
 
+- [audit-log-list-response](https://apis.io/schemas/replit/replit-audit-log-list-response/)
 - [budget-limit-increase-request-response](https://apis.io/schemas/replit/replit-budget-limit-increase-request-response/)
 - [budget-limit-increase-request-review](https://apis.io/schemas/replit/replit-budget-limit-increase-request-review/)
+- [budget-list-response](https://apis.io/schemas/replit/replit-budget-list-response/)
+- [budget-update](https://apis.io/schemas/replit/replit-budget-update/)
+- [budget-update-response](https://apis.io/schemas/replit/replit-budget-update-response/)
 - [Deployment](https://apis.io/schemas/replit/replit-deployment/)
+- [group-list-response](https://apis.io/schemas/replit/replit-group-list-response/)
+- [group-user-list-response](https://apis.io/schemas/replit/replit-group-user-list-response/)
 - [member-access-request-review](https://apis.io/schemas/replit/replit-member-access-request-review/)
+- [member-list-response](https://apis.io/schemas/replit/replit-member-list-response/)
+- [project-list-response](https://apis.io/schemas/replit/replit-project-list-response/)
 - [PublicPublishEnablementRequestReview](https://apis.io/schemas/replit/replit-public-publish-enablement-request-review/)
 - [PublishingRequestReview](https://apis.io/schemas/replit/replit-publishing-request-review/)
 - [Replit Repl](https://apis.io/schemas/replit/replit-repl/)
 - [usage-response](https://apis.io/schemas/replit/replit-usage-response/)
 - [User](https://apis.io/schemas/replit/replit-user/)
+- [workspace-list-response](https://apis.io/schemas/replit/replit-workspace-list-response/)
+- [workspace-response](https://apis.io/schemas/replit/replit-workspace-response/)
 
 #### JSON Structure (1)
 
